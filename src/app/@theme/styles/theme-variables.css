@@ -1,0 +1,71 @@
+.light-theme {
+    --background-color: rgb(245, 245, 245);
+    --block-background: white;
+    --block-border-color: rgb(235, 235, 235);
+    --page-background: #EBEBEB;
+
+    --block-text: #d8dde2;
+    --text-color: #010409;
+
+    --block-child-background: rgb(236, 236, 236);
+    --block-child-background-hover: rgb(221, 221, 221);
+    --block-child-border-color: #1c2430;
+    --selected-row-background: #0000005e;
+    --admin-color: rgb(248, 197, 255);
+    --student-color: rgb(182, 237, 255);
+    --roles-color: rgb(253, 57, 57);
+
+    /*scrollbar*/
+    --scrollbar-track: #f0f0f0;
+    --scrollbar-thumb: #c0c0c0;
+    --scrollbar-thumb-border: #f0f0f0;
+    --scrollbar-thumb-hover: #a0a0a0;
+}
+
+.dark-theme {
+    --background-color: #0d1117;
+    --block-background: #05080e;
+    --block-border-color: rgb(5, 10, 17);
+    --page-background: #575757;
+
+    --block-text: #0d1117;
+    --text-color: #dae0e6cb;
+
+    --block-child-background: #21262d;
+    --block-child-background-hover: #1e2229;
+    --block-child-border-color: #000000;
+    --selected-row-background: #636363;
+    --admin-color: rgb(128, 0, 107);
+    --student-color: rgb(0, 101, 134);
+    --roles-color: rgb(173, 0, 0);
+
+    /*scrollbar*/
+    --scrollbar-track: #080a0f;
+    --scrollbar-thumb: #555;
+    --scrollbar-thumb-border: #121518;
+    --scrollbar-thumb-hover: #777;
+}
+
+.dark1-theme {
+    --background-color: #d8fdf4;
+    --block-background: #b3ebc4;
+    --block-border-color: #bbfccb;
+    --page-background: #d3e9cf;
+
+    --block-text: #ccffdd;
+    --text-color: #011a00cb;
+
+    --block-child-background: #a8e4c3;
+    --block-child-background-hover: #ccffe0;
+    --block-child-border-color: #1c3d24;
+    --selected-row-background: #365833;
+    --admin-color: rgb(220, 255, 65);
+    --student-color: rgb(112, 233, 152);
+    --roles-color: rgb(255, 115, 0);
+
+    /*scrollbar*/
+    --scrollbar-track: #d6ffe2;
+    --scrollbar-thumb: #6ec291;
+    --scrollbar-thumb-border: #8effaa;
+    --scrollbar-thumb-hover: #7abd8a;
+}

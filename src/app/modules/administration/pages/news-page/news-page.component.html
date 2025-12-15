@@ -1,0 +1,11 @@
+<div class="users-page__header">
+    <p>Новости</p>
+</div>
+<div class="users-page__content">
+    <div class="users-page__table-wrapper">
+        <app-table
+            [columnHeaders]="['Id','Название', 'Описание', 'Enable']"
+            [data]="news">
+        </app-table>
+    </div>
+</div>
